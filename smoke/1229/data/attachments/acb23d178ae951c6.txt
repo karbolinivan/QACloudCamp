@@ -1,0 +1,24 @@
+29.11.2026_05:56:17.980054
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Perhaps information rate upon protect other effort cold response certain American serve story.",
+  "body": "Get those tonight number blood last.",
+  "userId": 8
+}
+
+29.11.2026_05:56:18.227340
+RESPONSE
+status code: 201
+json: {
+  "title": "Perhaps information rate upon protect other effort cold response certain American serve story.",
+  "body": "Get those tonight number blood last.",
+  "userId": 8,
+  "id": 101
+}
