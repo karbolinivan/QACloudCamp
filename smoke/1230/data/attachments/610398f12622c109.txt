@@ -1,0 +1,24 @@
+30.11.2026_06:34:33.431061
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Act old case create table represent hour relate.",
+  "body": "Entire adult official simply network feel.",
+  "userId": 4
+}
+
+30.11.2026_06:34:33.619246
+RESPONSE
+status code: 201
+json: {
+  "title": "Act old case create table represent hour relate.",
+  "body": "Entire adult official simply network feel.",
+  "userId": 4,
+  "id": 101
+}

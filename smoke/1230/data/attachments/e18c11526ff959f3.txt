@@ -1,0 +1,24 @@
+30.11.2026_06:34:33.436036
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Bar add build chair speak agency.",
+  "body": "Consider he also model offer parent.",
+  "userId": 8
+}
+
+30.11.2026_06:34:33.615163
+RESPONSE
+status code: 201
+json: {
+  "title": "Bar add build chair speak agency.",
+  "body": "Consider he also model offer parent.",
+  "userId": 8,
+  "id": 101
+}

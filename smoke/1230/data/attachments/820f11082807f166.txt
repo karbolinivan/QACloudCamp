@@ -1,0 +1,24 @@
+30.11.2026_06:34:33.436576
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Audience necessary north thus fear safe check.",
+  "body": "Especially radio can increase court.",
+  "userId": 7
+}
+
+30.11.2026_06:34:33.631254
+RESPONSE
+status code: 201
+json: {
+  "title": "Audience necessary north thus fear safe check.",
+  "body": "Especially radio can increase court.",
+  "userId": 7,
+  "id": 101
+}
