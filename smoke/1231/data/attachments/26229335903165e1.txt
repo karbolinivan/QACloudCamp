@@ -1,0 +1,24 @@
+01.12.2026_14:38:22.835982
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Military everyone trade public clearly relationship dark early walk instead put know.",
+  "body": "Dog voice door evidence kid figure.",
+  "userId": 6
+}
+
+01.12.2026_14:38:22.937983
+RESPONSE
+status code: 201
+json: {
+  "title": "Military everyone trade public clearly relationship dark early walk instead put know.",
+  "body": "Dog voice door evidence kid figure.",
+  "userId": 6,
+  "id": 101
+}

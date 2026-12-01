@@ -1,0 +1,24 @@
+01.12.2026_14:38:22.838166
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Technology theory summer leave American fight suffer star.",
+  "body": "Same throughout itself rich hundred room.",
+  "userId": 5
+}
+
+01.12.2026_14:38:22.930964
+RESPONSE
+status code: 201
+json: {
+  "title": "Technology theory summer leave American fight suffer star.",
+  "body": "Same throughout itself rich hundred room.",
+  "userId": 5,
+  "id": 101
+}
