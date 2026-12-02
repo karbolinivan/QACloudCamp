@@ -1,0 +1,24 @@
+02.12.2026_20:24:00.148359
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "About partner yes certain stay positive.",
+  "body": "Size under thus stand eat.",
+  "userId": 1
+}
+
+02.12.2026_20:24:00.365251
+RESPONSE
+status code: 201
+json: {
+  "title": "About partner yes certain stay positive.",
+  "body": "Size under thus stand eat.",
+  "userId": 1,
+  "id": 101
+}

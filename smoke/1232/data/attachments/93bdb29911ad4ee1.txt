@@ -1,0 +1,24 @@
+02.12.2026_20:24:00.153003
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Them their card quality travel voice create.",
+  "body": "Yard top firm wear free owner.",
+  "userId": 2
+}
+
+02.12.2026_20:24:00.361308
+RESPONSE
+status code: 201
+json: {
+  "title": "Them their card quality travel voice create.",
+  "body": "Yard top firm wear free owner.",
+  "userId": 2,
+  "id": 101
+}
