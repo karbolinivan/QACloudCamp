@@ -1,0 +1,24 @@
+04.12.2026_13:23:39.807476
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Could however back wonder art world impact son decision second century pull.",
+  "body": "International magazine small floor.",
+  "userId": 4
+}
+
+04.12.2026_13:23:39.983181
+RESPONSE
+status code: 201
+json: {
+  "title": "Could however back wonder art world impact son decision second century pull.",
+  "body": "International magazine small floor.",
+  "userId": 4,
+  "id": 101
+}
