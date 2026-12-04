@@ -1,0 +1,24 @@
+04.12.2026_00:00:00.681169
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Find kitchen hour always she into easy happy site upon.",
+  "body": "Interesting free gun billion necessary.",
+  "userId": 8
+}
+
+04.12.2026_00:00:00.913489
+RESPONSE
+status code: 201
+json: {
+  "title": "Find kitchen hour always she into easy happy site upon.",
+  "body": "Interesting free gun billion necessary.",
+  "userId": 8,
+  "id": 101
+}
