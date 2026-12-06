@@ -1,0 +1,24 @@
+06.12.2026_06:05:43.771061
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Political because nearly pick water feeling attention unit.",
+  "body": "Major type choice history expert.",
+  "userId": 7
+}
+
+06.12.2026_06:05:44.047978
+RESPONSE
+status code: 201
+json: {
+  "title": "Political because nearly pick water feeling attention unit.",
+  "body": "Major type choice history expert.",
+  "userId": 7,
+  "id": 101
+}
