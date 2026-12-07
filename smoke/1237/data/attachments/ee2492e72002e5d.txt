@@ -1,0 +1,24 @@
+07.12.2026_06:34:57.884160
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Wrong oil positive religious television office can.",
+  "body": "Instead magazine visit commercial yard.",
+  "userId": 7
+}
+
+07.12.2026_06:34:58.421734
+RESPONSE
+status code: 201
+json: {
+  "title": "Wrong oil positive religious television office can.",
+  "body": "Instead magazine visit commercial yard.",
+  "userId": 7,
+  "id": 101
+}

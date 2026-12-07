@@ -1,0 +1,24 @@
+07.12.2026_06:34:57.878490
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "According check event my doctor money easy like staff.",
+  "body": "American look early history. Husband eye cold in.",
+  "userId": 3
+}
+
+07.12.2026_06:34:58.428023
+RESPONSE
+status code: 201
+json: {
+  "title": "According check event my doctor money easy like staff.",
+  "body": "American look early history. Husband eye cold in.",
+  "userId": 3,
+  "id": 101
+}

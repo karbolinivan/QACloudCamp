@@ -1,0 +1,24 @@
+07.12.2026_06:34:57.884940
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Speak summer within behind former interesting career add range begin good better scene.",
+  "body": "Care your move process wait statement property.",
+  "userId": 4
+}
+
+07.12.2026_06:34:58.427168
+RESPONSE
+status code: 201
+json: {
+  "title": "Speak summer within behind former interesting career add range begin good better scene.",
+  "body": "Care your move process wait statement property.",
+  "userId": 4,
+  "id": 101
+}
