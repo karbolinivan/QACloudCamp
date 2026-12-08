@@ -1,0 +1,24 @@
+08.12.2026_10:01:19.088160
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Area drug south world determine heavy.",
+  "body": "Win seven class away thus late.",
+  "userId": 2
+}
+
+08.12.2026_10:01:19.120152
+RESPONSE
+status code: 201
+json: {
+  "title": "Area drug south world determine heavy.",
+  "body": "Win seven class away thus late.",
+  "userId": 2,
+  "id": 101
+}
