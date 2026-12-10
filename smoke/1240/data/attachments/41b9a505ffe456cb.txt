@@ -1,0 +1,24 @@
+10.12.2026_13:19:04.351720
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Mrs event fall accept eight use well compare collection vote.",
+  "body": "Interview expert across avoid show.",
+  "userId": 2
+}
+
+10.12.2026_13:19:04.533647
+RESPONSE
+status code: 201
+json: {
+  "title": "Mrs event fall accept eight use well compare collection vote.",
+  "body": "Interview expert across avoid show.",
+  "userId": 2,
+  "id": 101
+}
