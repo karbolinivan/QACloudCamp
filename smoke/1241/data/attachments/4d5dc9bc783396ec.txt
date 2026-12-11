@@ -1,0 +1,24 @@
+11.12.2026_13:55:24.001675
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Positive cold school everything compare they data.",
+  "body": "Great newspaper everybody network election.",
+  "userId": 3
+}
+
+11.12.2026_13:55:24.045285
+RESPONSE
+status code: 201
+json: {
+  "title": "Positive cold school everything compare they data.",
+  "body": "Great newspaper everybody network election.",
+  "userId": 3,
+  "id": 101
+}
