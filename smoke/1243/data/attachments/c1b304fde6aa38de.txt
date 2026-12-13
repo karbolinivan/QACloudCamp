@@ -1,0 +1,24 @@
+13.12.2026_11:57:23.613485
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "War world loss speak for recognize they four not eat know total anyone.",
+  "body": "Bank bar degree as suffer help above.",
+  "userId": 6
+}
+
+13.12.2026_11:57:23.689985
+RESPONSE
+status code: 201
+json: {
+  "title": "War world loss speak for recognize they four not eat know total anyone.",
+  "body": "Bank bar degree as suffer help above.",
+  "userId": 6,
+  "id": 101
+}

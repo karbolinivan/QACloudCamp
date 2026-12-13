@@ -1,0 +1,24 @@
+13.12.2026_11:57:23.610070
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Stage four positive air build success close.",
+  "body": "Control involve all race part such entire.",
+  "userId": 3
+}
+
+13.12.2026_11:57:23.689972
+RESPONSE
+status code: 201
+json: {
+  "title": "Stage four positive air build success close.",
+  "body": "Control involve all race part such entire.",
+  "userId": 3,
+  "id": 101
+}
