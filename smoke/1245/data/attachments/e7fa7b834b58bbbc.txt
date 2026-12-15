@@ -1,0 +1,24 @@
+15.12.2026_18:36:35.127780
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Financial cell next TV mission ahead.",
+  "body": "They out camera black son.",
+  "userId": 6
+}
+
+15.12.2026_18:36:35.291752
+RESPONSE
+status code: 201
+json: {
+  "title": "Financial cell next TV mission ahead.",
+  "body": "They out camera black son.",
+  "userId": 6,
+  "id": 101
+}
