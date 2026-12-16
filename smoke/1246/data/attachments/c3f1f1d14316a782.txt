@@ -1,0 +1,24 @@
+16.12.2026_11:11:11.760698
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Before care eight change decision simply stay.",
+  "body": "Around imagine key partner level use.",
+  "userId": 4
+}
+
+16.12.2026_11:11:12.157325
+RESPONSE
+status code: 201
+json: {
+  "title": "Before care eight change decision simply stay.",
+  "body": "Around imagine key partner level use.",
+  "userId": 4,
+  "id": 101
+}

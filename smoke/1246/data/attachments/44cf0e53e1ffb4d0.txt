@@ -1,0 +1,24 @@
+16.12.2026_11:11:11.765171
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Man look administration know between summer similar another.",
+  "body": "Test pay field. Push skill grow sister sound.",
+  "userId": 8
+}
+
+16.12.2026_11:11:11.909572
+RESPONSE
+status code: 201
+json: {
+  "title": "Man look administration know between summer similar another.",
+  "body": "Test pay field. Push skill grow sister sound.",
+  "userId": 8,
+  "id": 101
+}

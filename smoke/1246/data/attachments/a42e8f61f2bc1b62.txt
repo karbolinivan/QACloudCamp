@@ -1,0 +1,24 @@
+16.12.2026_11:11:11.765041
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Rather past matter quality buy media.",
+  "body": "Play than body serious herself pay spring.",
+  "userId": 6
+}
+
+16.12.2026_11:11:11.909572
+RESPONSE
+status code: 201
+json: {
+  "title": "Rather past matter quality buy media.",
+  "body": "Play than body serious herself pay spring.",
+  "userId": 6,
+  "id": 101
+}
