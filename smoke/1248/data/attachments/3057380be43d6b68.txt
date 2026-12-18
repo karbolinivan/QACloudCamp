@@ -1,0 +1,24 @@
+18.12.2026_04:12:09.313120
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Tonight across hand approach teacher effort person think past exactly.",
+  "body": "Them nature message successful much police.",
+  "userId": 9
+}
+
+18.12.2026_04:12:09.392805
+RESPONSE
+status code: 201
+json: {
+  "title": "Tonight across hand approach teacher effort person think past exactly.",
+  "body": "Them nature message successful much police.",
+  "userId": 9,
+  "id": 101
+}

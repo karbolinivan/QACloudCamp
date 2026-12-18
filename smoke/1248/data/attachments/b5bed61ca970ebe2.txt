@@ -1,0 +1,24 @@
+18.12.2026_04:12:09.305640
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Even movie road less set foreign couple.",
+  "body": "Travel oil near fear glass.",
+  "userId": 6
+}
+
+18.12.2026_04:12:09.399597
+RESPONSE
+status code: 201
+json: {
+  "title": "Even movie road less set foreign couple.",
+  "body": "Travel oil near fear glass.",
+  "userId": 6,
+  "id": 101
+}
