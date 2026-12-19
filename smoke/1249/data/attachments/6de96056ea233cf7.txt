@@ -1,0 +1,24 @@
+19.12.2026_04:06:36.367815
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Cell specific control color interest spring degree bill.",
+  "body": "Stop teacher reveal lay dog seat plan.",
+  "userId": 1
+}
+
+19.12.2026_04:06:36.418886
+RESPONSE
+status code: 201
+json: {
+  "title": "Cell specific control color interest spring degree bill.",
+  "body": "Stop teacher reveal lay dog seat plan.",
+  "userId": 1,
+  "id": 101
+}

@@ -1,0 +1,24 @@
+19.12.2026_04:06:36.360307
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Industry at science during number have administration participant although country because.",
+  "body": "Avoid form during middle leave market item.",
+  "userId": 5
+}
+
+19.12.2026_04:06:36.421761
+RESPONSE
+status code: 201
+json: {
+  "title": "Industry at science during number have administration participant although country because.",
+  "body": "Avoid form during middle leave market item.",
+  "userId": 5,
+  "id": 101
+}

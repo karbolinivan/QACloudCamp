@@ -1,0 +1,24 @@
+19.12.2026_04:06:36.366857
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Large model front he maybe machine push nor statement marriage heart.",
+  "body": "Whom with herself clearly may off car.",
+  "userId": 9
+}
+
+19.12.2026_04:06:36.421600
+RESPONSE
+status code: 201
+json: {
+  "title": "Large model front he maybe machine push nor statement marriage heart.",
+  "body": "Whom with herself clearly may off car.",
+  "userId": 9,
+  "id": 101
+}
