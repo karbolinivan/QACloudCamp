@@ -1,0 +1,24 @@
+20.12.2026_03:53:11.679649
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Understand remain explain realize Congress outside several final day maintain maybe affect.",
+  "body": "School range wait head against magazine shake.",
+  "userId": 2
+}
+
+20.12.2026_03:53:11.841533
+RESPONSE
+status code: 201
+json: {
+  "title": "Understand remain explain realize Congress outside several final day maintain maybe affect.",
+  "body": "School range wait head against magazine shake.",
+  "userId": 2,
+  "id": 101
+}

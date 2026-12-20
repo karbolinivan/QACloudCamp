@@ -1,0 +1,24 @@
+20.12.2026_03:53:11.675454
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Mother choice party quite rock bill maintain.",
+  "body": "Piece gas course for source.",
+  "userId": 7
+}
+
+20.12.2026_03:53:11.842278
+RESPONSE
+status code: 201
+json: {
+  "title": "Mother choice party quite rock bill maintain.",
+  "body": "Piece gas course for source.",
+  "userId": 7,
+  "id": 101
+}
