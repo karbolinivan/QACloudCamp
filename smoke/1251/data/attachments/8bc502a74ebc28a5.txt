@@ -1,0 +1,24 @@
+21.12.2026_04:17:32.201099
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Level more state attorney which doctor police break focus break.",
+  "body": "Treatment letter writer manager cold plan way.",
+  "userId": 9
+}
+
+21.12.2026_04:17:32.520808
+RESPONSE
+status code: 201
+json: {
+  "title": "Level more state attorney which doctor police break focus break.",
+  "body": "Treatment letter writer manager cold plan way.",
+  "userId": 9,
+  "id": 101
+}

@@ -1,0 +1,24 @@
+21.12.2026_04:17:32.197157
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Cold leg service audience fly human laugh either sign seat bad today.",
+  "body": "National point question option.",
+  "userId": 6
+}
+
+21.12.2026_04:17:32.507509
+RESPONSE
+status code: 201
+json: {
+  "title": "Cold leg service audience fly human laugh either sign seat bad today.",
+  "body": "National point question option.",
+  "userId": 6,
+  "id": 101
+}
