@@ -1,0 +1,13 @@
+22.12.2026_05:46:13.937720
+REQUEST: DELETE
+url: https://jsonplaceholder.typicode.com/posts/101
+headers: null
+cookie: None
+data: None
+params: None
+json: null
+
+22.12.2026_05:46:14.078551
+RESPONSE
+status code: 200
+json: {}
