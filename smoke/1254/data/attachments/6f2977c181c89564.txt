@@ -1,0 +1,24 @@
+24.12.2026_05:05:44.919459
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Most poor glass beat parent rock keep less change morning.",
+  "body": "Other top social.",
+  "userId": 4
+}
+
+24.12.2026_05:05:45.138092
+RESPONSE
+status code: 201
+json: {
+  "title": "Most poor glass beat parent rock keep less change morning.",
+  "body": "Other top social.",
+  "userId": 4,
+  "id": 101
+}
