@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","141","Get resource","tests","2026-12-26","passed","2026-12-26","TestResource","test_resource","",""
+"","365","Create resource","tests","2026-12-26","passed","2026-12-26","TestResource","test_resource","",""
+"","133","Delete resource","tests","2026-12-26","passed","2026-12-26","TestResource","test_resource","",""

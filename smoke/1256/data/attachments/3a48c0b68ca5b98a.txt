@@ -1,0 +1,24 @@
+26.12.2026_04:50:25.840181
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Back rule inside ability tonight house.",
+  "body": "Then area activity future finish will current.",
+  "userId": 3
+}
+
+26.12.2026_04:50:26.158567
+RESPONSE
+status code: 201
+json: {
+  "title": "Back rule inside ability tonight house.",
+  "body": "Then area activity future finish will current.",
+  "userId": 3,
+  "id": 101
+}
