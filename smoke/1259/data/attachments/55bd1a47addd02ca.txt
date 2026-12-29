@@ -1,0 +1,24 @@
+29.12.2026_06:08:20.242967
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Side year relate party media light price recently bit clear claim church.",
+  "body": "Whole certainly attorney culture certainly.",
+  "userId": 7
+}
+
+29.12.2026_06:08:20.415289
+RESPONSE
+status code: 201
+json: {
+  "title": "Side year relate party media light price recently bit clear claim church.",
+  "body": "Whole certainly attorney culture certainly.",
+  "userId": 7,
+  "id": 101
+}
