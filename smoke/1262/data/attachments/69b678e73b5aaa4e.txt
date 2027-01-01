@@ -1,0 +1,24 @@
+01.01.2027_05:40:26.279274
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "General author with bag statement method direction right effect range.",
+  "body": "Very player firm civil bit.",
+  "userId": 9
+}
+
+01.01.2027_05:40:26.463483
+RESPONSE
+status code: 201
+json: {
+  "title": "General author with bag statement method direction right effect range.",
+  "body": "Very player firm civil bit.",
+  "userId": 9,
+  "id": 101
+}

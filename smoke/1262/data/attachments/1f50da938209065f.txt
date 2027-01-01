@@ -1,0 +1,24 @@
+01.01.2027_05:40:26.274280
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Student rate window none professional best other see trade.",
+  "body": "Front a newspaper.",
+  "userId": 8
+}
+
+01.01.2027_05:40:26.469859
+RESPONSE
+status code: 201
+json: {
+  "title": "Student rate window none professional best other see trade.",
+  "body": "Front a newspaper.",
+  "userId": 8,
+  "id": 101
+}
