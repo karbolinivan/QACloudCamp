@@ -1,0 +1,24 @@
+02.01.2027_05:03:17.539550
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Clear tough purpose close let center left wide level.",
+  "body": "Mouth watch else hair degree Democrat office.",
+  "userId": 1
+}
+
+02.01.2027_05:03:17.601916
+RESPONSE
+status code: 201
+json: {
+  "title": "Clear tough purpose close let center left wide level.",
+  "body": "Mouth watch else hair degree Democrat office.",
+  "userId": 1,
+  "id": 101
+}

@@ -1,0 +1,24 @@
+02.01.2027_05:03:17.540608
+REQUEST: POST
+url: https://jsonplaceholder.typicode.com/posts
+headers: {
+  "Content-Type": "application/json"
+}
+cookie: None
+data: None
+params: None
+json: {
+  "title": "Remain arm teach offer light loss stage leave life experience.",
+  "body": "Student appear full.",
+  "userId": 3
+}
+
+02.01.2027_05:03:17.601712
+RESPONSE
+status code: 201
+json: {
+  "title": "Remain arm teach offer light loss stage leave life experience.",
+  "body": "Student appear full.",
+  "userId": 3,
+  "id": 101
+}
